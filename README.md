@@ -1,5 +1,9 @@
 # COVID-19 Data Analysis Dashboard
 
+![Power BI dashboard summary showing case KPIs and trends](Covid%20Summary%20Data.png)
+
+**[Download the Power BI report](Covid_Project.pbix)** and open it in Power BI Desktop. If you do not have Power BI, view the [summary](Covid%20Summary%20Data.png), [continent](Continent%20Overview.png), [country](Country%20Analysis.png), or [India](India%20Covid-19%20Overview.png) screenshot.
+
 ## Overview
 
 This project is an interactive **COVID-19 dashboard created using Microsoft Power BI**. It presents COVID-19 statistics through different dashboard views, including continent, country, and India-level analysis.
